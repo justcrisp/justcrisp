@@ -7,3 +7,4 @@ My Products:
 
 My Skills For Agents Running In My Baby Mac Mini:
 - [crisp-skills](https://github.com/justcrisp/crisp-skills) - A governance library for human–agent engineering teams.
+- [crisp-skills](https://github.com/justcrisp/crisp-stack-skills) - Four pre-work skills for AI assistants: restate the goal, supply the missing words, interview for your criteria, and demand evidence for a 10x revision.

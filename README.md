@@ -2,7 +2,7 @@
 
 My Products:
 - [Crispip](https://crispextension.com/pip-expert/en/) - Several videos in one floating window: four layouts, per-video controls, screenshot, 5-hour recording, cinema mode. WebRTC peer-to-peer, never through a server.
-- [CrispLogin](https://crispextension.com/login-expert/en/) - Several accounts on one site, one click apart. Closing the last tab wipes cookies, storage and history. Per-container proxy exit, user agent and encrypted snapshot vault.
+- [CrispLogin](https://crispextension.com/login-expert/en/) - Several accounts on one site, one click apart. Closing the last tab wipes cookies, storage and history. Per-container proxy exit, user agent and encrypted snapshot vault. [Repository Here](https://github.com/justcrisp/chrome-crisplogin)
 - [CrispGuard](https://crispextension.com/privacy-guard/en/) - Masks keywords, images and page areas on any site: bar, blur, mosaic, spotlight, veil, decoy page. Per-site rules, site lock, on-device camera sentry.
 
 My Skills For Agents Running In My Baby Mac Mini:
